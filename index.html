@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulário de Vinicius</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <section class="caixa">
+    <img src="Hello-kitty.png" alt="Hello Kitty" class="hello-kitty">
+    <img src="hellokitty1.png" alt="hello Kitty" class="hellokitty">
+
+    <form class="formulario">
+      <h2>Formulário</h2>
+
+      <label for="nome">Nome</label>
+      <input type="text" id="nome" name="nome" placeholder="Digite seu nome">
+
+      <p>Gênero</p>
+      <label><input type="radio" name="genero" value="masculino"> Masculino</label>
+      <label><input type="radio" name="genero" value="feminino"> Feminino</label>
+      <label><input type="radio" name="genero" value="N binario"> N binário</label>
+
+      <p>Interesses</p>
+      <label><input type="checkbox" name="interesses" value="esportes"> Esportes</label>
+      <label><input type="checkbox" name="interesses" value="musica"> Música</label>
+      <label><input type="checkbox" name="interesses" value="viagem"> Viagem</label>
+
+      <label for="pais">País</label>
+      <select id="pais" name="pais">
+        <option value="Venezuela">Venezuela</option>
+        <option value="Afeganistao">Afeganistao</option>
+        <option value="Cuba">Cuba</option>
+        <option value="EUA">EUA</option>
+        <option value="Brasil">Brasil</option>
+        <option value="Argentina">Argentina</option>
+
+      </select>
+
+      <label for="data">Data de Nascimento</label>
+      <input type="date" id="data" name="data">
+
+      <button type="submit">Submit</button>
+    </form>
+  </section>
+</body>
+</html>

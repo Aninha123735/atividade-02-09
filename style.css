@@ -1,0 +1,104 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat&display=swap');
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Montserrat', sans-serif;
+}
+
+body {
+  background-color: hsla(316, 30%, 63%, 0.537);
+}
+
+.caixa {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 20px;
+}
+
+.formulario {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+  max-width: 400px;
+  background-color: rgba(235, 216, 230, 0.701);
+  padding: 20px;
+}
+
+.formulario h2 {
+  margin-bottom: 15px;
+}
+
+input[type="text"],
+input[type="date"],
+select {
+  padding: 8px;
+  border: 1px solid #aaa;
+  border-radius: 4px;
+}
+
+button {
+  margin-top: 10px;
+  padding: 10px;
+  border: none;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.hellokitty {
+  position: fixed !important;
+  bottom: 0 !important;
+  right: 0 !important;   
+  left: auto !important; 
+  transform: none !important;
+  margin: 0 !important;
+  width: 150px;
+  height: auto;
+  z-index: 1000;
+}
+.hello-kitty {
+  position: fixed;  
+  top: 0;          
+  left: 0;          
+  width: 150px;      
+  height: auto;
+  z-index: 1000;     
+}
+
+/*desk*/
+@media screen and (min-width: 768px) {
+  .caixa {
+    align-items: center;
+  }
+
+  .formulario {
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    padding: 30px;
+  }
+
+  button {
+    background-color: #0d6efd;
+    color: white;
+  }
+}
+
+/*celular*/
+@media screen and (max-width: 767px) {
+  .formulario {
+    border-radius: 0;
+    box-shadow: none;
+    background-color: #f9f9f9;
+  }
+
+  button {
+    background-color: transparent;
+    color: black;
+    border: 1px solid #aaa;
+  }
+}
